@@ -1,4 +1,28 @@
-# Shan'raq Blood
+<p align="center">
+  <a href="https://shanraq.com/blood">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/readme-pulse-still.svg">
+      <img src="assets/brand/readme-pulse.svg" width="100%" alt="Shan'raq Blood logo with a red heartbeat">
+    </picture>
+  </a>
+</p>
+
+<h1 align="center">Shan'raq Blood</h1>
+
+<p align="center">
+  <a href="https://github.com/anomalyco/blood/releases/tag/v0.0.28"><img src="https://img.shields.io/badge/Blood-0.0.28-d62d3e" alt="Blood 0.0.28"></a>
+  <a href="https://webassembly.org/"><img src="https://img.shields.io/badge/target-WebAssembly-654ff0?logo=webassembly&amp;logoColor=white" alt="WebAssembly target"></a>
+  <a href="Makefile"><img src="https://img.shields.io/badge/build-Make-287ca5" alt="Build with Make"></a>
+  <a href="https://clang.llvm.org/"><img src="https://img.shields.io/badge/LLVM-Clang-32689a?logo=llvm&amp;logoColor=white" alt="LLVM Clang"></a>
+  <a href="https://lld.llvm.org/"><img src="https://img.shields.io/badge/linker-LLD-526882" alt="LLD linker"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2f855a" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://shanraq.com/blood">Overview</a> ·
+  <a href="https://shanraq.com/examples/loom">Live gallery</a> ·
+  <a href="core/README.md">Core API</a>
+</p>
 
 An experimental MIT-licensed framework for interactive graphics and audio analysis.
 The Blood compiler and the Shan'raq framework are separate projects.
